@@ -1,7 +1,7 @@
 === GP WordUP Kraków ===
 Contributors: meloniq
 Tags: glotpress, wordup, krakow
-Tested up to: 6.8
+Tested up to: 7.0
 Stable tag: 1.0
 License: GPLv2
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
